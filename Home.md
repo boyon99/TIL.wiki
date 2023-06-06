@@ -23,5 +23,7 @@
    - [개발자 도구](https://github.com/boyon99/TIL/blob/main/develop/23-03-08-devtools.md)
    - [Software Development Life Cycle](https://github.com/boyon99/TIL/blob/main/develop/23-03-13-SDLC.md)
    - 디버깅
-   - TDD와 단위테스트
+   - TDD와 단위테스트(테스트코드)
+   - 코너케이스와 테스트 케이스, JEST를 통한 코너케이스 작성하기
+   - solid
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
