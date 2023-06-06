@@ -16,7 +16,7 @@
 - [SCSS](https://github.com/boyon99/TIL/blob/main/css/23-01-31-sass.md)
 
 
-## develop
+## DEVELOP
 
 - [develop](https://github.com/boyon99/TIL/tree/main/develop)
    - [console](https://github.com/boyon99/TIL/blob/main/develop/23-01-06-console.md)
