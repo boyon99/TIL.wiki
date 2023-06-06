@@ -27,6 +27,7 @@
    - 코너케이스와 테스트 케이스
    - JEST를 통한 코너케이스 작성하기
    - solid
+   - [라이브러리를 선택하는 방법](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-library.md)
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
 
 
