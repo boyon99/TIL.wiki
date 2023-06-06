@@ -44,3 +44,10 @@
    - [markdown](https://github.com/boyon99/TIL/blob/main/git/22-12-14-markdown.md)
    - [gitflow](https://github.com/boyon99/TIL/blob/main/git/23-02-11-gitflow.md)
    - [version control system](https://github.com/boyon99/TIL/blob/main/git/23-03-13-version-control-system.md)
+
+## LINUX
+
+- [linux](https://github.com/boyon99/TIL/tree/main/linux)
+   - [리눅스 명령어](https://github.com/boyon99/TIL/blob/main/linux/22-12-12-linux-command.md)
+   - [vi 편집기 명령어](https://github.com/boyon99/TIL/blob/main/linux/22-12-12-vim.md)
+
