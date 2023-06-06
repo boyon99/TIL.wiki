@@ -59,19 +59,20 @@
 ## TYPESCRIPT
 
 - [ts](https://github.com/boyon99/TIL/tree/main/ts)
-  - [타입스크립트 구성](./23-03-05-tsconfig.md)
-  - [타입 기본](./23-03-05-types.md)
-  - [타입 추론](./23-03-05-inference.md)
-  - [타입 단언](./23-03-06-assertion.md)
-  - [타입 가드](./23-03-06-guards.md)
-  - [인터페이스](./23-03-07-interface.md)
-  - [타입 별칭](./23-03-06-type-aliases.md)
-  - [제네릭](./23-03-07-generic.md)
-  - [함수](./23-03-07-function.md)
-  - [클래스](./23-03-07-class.md)
-  - [모듈](./23-03-07-module.md)
-  - [유틸리티 타입](./23-03-08-utility-types.md)
-  - [optional](./23-03-08-optional.md)
+  - [타입스크립트 구성](https://github.com/boyon99/TIL/tree/main/ts/23-03-05-tsconfig.md)
+  - [타입 기본](https://github.com/boyon99/TIL/tree/main/ts/23-03-05-types.md)
+  - [타입 추론](https://github.com/boyon99/TIL/tree/main/ts/23-03-05-inference.md)
+  - [타입 단언](https://github.com/boyon99/TIL/tree/main/ts/23-03-06-assertion.md)
+  - [타입 가드](https://github.com/boyon99/TIL/tree/main/ts/23-03-06-guards.md)
+  - [인터페이스](https://github.com/boyon99/TIL/tree/main/ts/23-03-07-interface.md)
+  - [타입 별칭](https://github.com/boyon99/TIL/tree/main/ts/23-03-06-type-aliases.md)
+  - [제네릭](https://github.com/boyon99/TIL/tree/main/ts/23-03-07-generic.md)
+  - [함수](https://github.com/boyon99/TIL/tree/main/ts/23-03-07-function.md)
+  - [클래스](https://github.com/boyon99/TIL/tree/main/ts/23-03-07-class.md)
+  - [모듈](https://github.com/boyon99/TIL/tree/main/ts/23-03-07-module.md)
+  - [유틸리티 타입](https://github.com/boyon99/TIL/tree/main/ts/23-03-08-utility-types.md)
+  - [optional](https://github.com/boyon99/TIL/tree/main/ts/23-03-08-optional.md)
+
 
 ## 체크리스트
 
