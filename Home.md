@@ -94,8 +94,7 @@
 >>   - [javascript library 공부](https://github.com/boyon99/frontend)
 
 > 📌
->>   - [canvas api를 활용한 공룡 달리기 게임 JS 구현 실습](https://github.com/boyon99/javascript_T-Rex-Game)
->>   - [canvas api를 활용한 그림판](https://github.com/boyon99/canvas-api)
+>>   - [canvas api를 활용한 공룡 달리기 게임 JS 구현 실습](https://github.com/boyon99/javascript_T-Rex-Game) & [canvas api를 활용한 그림판](https://github.com/boyon99/canvas-api)
 >>   - [Interval function을 활용한 타이머](https://github.com/boyon99/javascript_timer)
 
 ## REACT
