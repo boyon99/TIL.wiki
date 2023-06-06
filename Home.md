@@ -16,7 +16,7 @@
 - [SCSS](https://github.com/boyon99/TIL/blob/main/css/23-01-31-sass.md)
 
 
-## DEVELOP
+## develop
 
 - [develop](https://github.com/boyon99/TIL/tree/main/develop)
    - [console](https://github.com/boyon99/TIL/blob/main/develop/23-01-06-console.md)
@@ -24,6 +24,7 @@
    - [Software Development Life Cycle](https://github.com/boyon99/TIL/blob/main/develop/23-03-13-SDLC.md)
    - 디버깅
    - TDD와 단위테스트(테스트코드)
-   - 코너케이스와 테스트 케이스, JEST를 통한 코너케이스 작성하기
+   - 코너케이스와 테스트 케이스
+   - JEST를 통한 코너케이스 작성하기
    - solid
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
