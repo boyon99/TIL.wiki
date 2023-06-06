@@ -2,7 +2,6 @@
 
 
 ## HTML / CSS
-#### TIL
 - [HTML](https://github.com/boyon99/TIL/tree/main/html)
    - [크로스 브라우징](https://github.com/boyon99/TIL/blob/main/html/22-12-12-%20reset-normalize.md)
    - [emmet](https://github.com/boyon99/TIL/blob/main/html/22-12-15-emmet.md)
@@ -21,7 +20,6 @@
 
 
 ## DEVELOP
-#### TIL
 - [develop](https://github.com/boyon99/TIL/tree/main/develop)
    - [console](https://github.com/boyon99/TIL/blob/main/develop/23-01-06-console.md)
    - [개발자 도구](https://github.com/boyon99/TIL/blob/main/develop/23-03-08-devtools.md)
@@ -36,8 +34,6 @@
 
 
 ## NODE
-
-#### TIL
 - [node](https://github.com/boyon99/TIL/tree/main/node)
    - [bundler](https://github.com/boyon99/TIL/blob/main/node/23-01-02-bundler.md)
    - [유의적 버전](https://github.com/boyon99/TIL/blob/main/node/23-01-19-Semantic-Versioning.md)
@@ -52,8 +48,6 @@
 
 
 ## GIT
-
-#### TIL
 - [git](https://github.com/boyon99/TIL/tree/main/git)
    - [gitignore](https://github.com/boyon99/TIL/blob/main/git/22-12-13-gitignore.md)
    - [markdown](https://github.com/boyon99/TIL/blob/main/git/22-12-14-markdown.md)
@@ -66,13 +60,11 @@ STUDY
 
 
 ## LINUX
-#### TIL
 - [linux](https://github.com/boyon99/TIL/tree/main/linux)
    - [리눅스 명령어](https://github.com/boyon99/TIL/blob/main/linux/22-12-12-linux-command.md)
    - [vi 편집기 명령어](https://github.com/boyon99/TIL/blob/main/linux/22-12-12-vim.md)
 
 ## NEXT
-#### TIL
 - [next](https://github.com/boyon99/TIL/tree/main/next)
 
 #### REPO
@@ -81,7 +73,6 @@ STUDY
 - [next](https://github.com/boyon99/next.js)
 
 ## TS
-#### TIL
 - [ts](https://github.com/boyon99/TIL/tree/main/ts)
   - [타입스크립트 구성](https://github.com/boyon99/TIL/tree/main/ts/23-03-05-tsconfig.md)
   - [타입 기본](https://github.com/boyon99/TIL/tree/main/ts/23-03-05-types.md)
@@ -103,7 +94,6 @@ STUDY
 
 
 ## JS
-#### TIL
 - [JS](https://github.com/boyon99/TIL/blob/main/js/README.md)
 
 #### REPO
@@ -118,7 +108,6 @@ PROJECT
 - [Interval function을 활용한 타이머](https://github.com/boyon99/javascript_timer)
 
 ## REACT
-#### TIL
 - [REACT](https://github.com/boyon99/TIL/tree/main/react)
 #### REPO
 STUDY
