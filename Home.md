@@ -56,7 +56,7 @@
 
 - [next](https://github.com/boyon99/TIL/tree/main/next)
 
-## TYPESCRIPT
+## TS
 
 - [ts](https://github.com/boyon99/TIL/tree/main/ts)
   - [타입스크립트 구성](https://github.com/boyon99/TIL/tree/main/ts/23-03-05-tsconfig.md)
@@ -73,7 +73,13 @@
   - [유틸리티 타입](https://github.com/boyon99/TIL/tree/main/ts/23-03-08-utility-types.md)
   - [optional](https://github.com/boyon99/TIL/tree/main/ts/23-03-08-optional.md)
 
+## JS
+
+
+## REACT
+
 
 ## 체크리스트
 
 - [ ] `NEXT`  TIL 및 레포지토리 정리하기
+- [ ] `JS` DEEP DIVE 공부 및 정리하기 & TIL 정리하기
