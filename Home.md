@@ -100,8 +100,6 @@
    - [ajax](https://github.com/boyon99/Ajax)
    - [json-server를 사용하여 rest-api 배우기](https://github.com/boyon99/REST-API)
    - [javascript library 공부](https://github.com/boyon99/frontend)
-
----
 - project
    - [canvas api를 활용한 공룡 달리기 게임 JS 구현 실습](https://github.com/boyon99/javascript_T-Rex-Game)
    - [canvas api를 활용한 그림판](https://github.com/boyon99/canvas-api)
@@ -114,8 +112,6 @@
    - [zustand](https://github.com/boyon99/zustand)
    - [redux](https://github.com/boyon99/redux)
    - [react](https://github.com/boyon99/react-project)
-
----
 - project
    - [컴포넌트 성능 최적화를 위한 투두](https://github.com/boyon99/react_todo-app)
    - [axios를 활용하여 뉴스뷰어 웹 만들기](https://github.com/boyon99/react_news-viewer)
