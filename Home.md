@@ -91,7 +91,7 @@
 
 > 📌
 >>   - [ajax](https://github.com/boyon99/Ajax) & [json-server를 사용하여 rest-api 배우기](https://github.com/boyon99/REST-API)
->>   - [javascript library 공부](https://github.com/boyon99/frontend)
+
 
 > 📌
 >>   - [canvas api를 활용한 공룡 달리기 게임 JS 구현 실습](https://github.com/boyon99/javascript_T-Rex-Game) & [canvas api를 활용한 그림판](https://github.com/boyon99/canvas-api)
