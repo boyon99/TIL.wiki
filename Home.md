@@ -54,6 +54,10 @@
 
 ## NEXT
 - [next](https://github.com/boyon99/TIL/tree/main/next)
+   - [렌더링 방식](https://github.com/boyon99/TIL/blob/main/next/23-06-01-rendering.md)
+   - [Pages와 Layouts](https://github.com/boyon99/TIL/blob/main/next/23-06-02-pages.md)
+   - [next components](https://github.com/boyon99/TIL/blob/main/next/23-06-03-components.md)
+   - [functions](https://github.com/boyon99/TIL/blob/main/next/23-06-04-functions.md)
 
 ## TS
 - [ts](https://github.com/boyon99/TIL/tree/main/ts)
