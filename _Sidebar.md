@@ -1,13 +1,12 @@
 #### site
 - [유용한 사이트 모음](https://github.com/boyon99/TIL/wiki/SITE)
 
-#### study
-- [HTML / CSS](https://github.com/boyon99/TIL/wiki#html--css)
-- [DEVELOP](https://github.com/boyon99/TIL/wiki#develop)
-- [NODE](https://github.com/boyon99/TIL/wiki#node)
-- [GIT](https://github.com/boyon99/TIL/wiki#git)
-- [LINUX](https://github.com/boyon99/TIL/wiki#linux)
-- [NEXT](https://github.com/boyon99/TIL/wiki#next)
-- [TS](https://github.com/boyon99/TIL/wiki#ts)
-- [JS](https://github.com/boyon99/TIL/wiki#js)
-- [REACT](https://github.com/boyon99/TIL/wiki#react)
+#### repo
+- [express](https://github.com/boyon99/express)
+- [git](https://github.com/boyon99/git)
+- [next](https://github.com/boyon99/next.js)
+- [ts](https://github.com/boyon99/typescript)
+- [webpack](https://github.com/boyon99/Webpack) & [parcel](https://github.com/boyon99/Parcel)
+- [zustand](https://github.com/boyon99/zustand) & [redux](https://github.com/boyon99/redux) 
+- [react](https://github.com/boyon99/react-project)
+
