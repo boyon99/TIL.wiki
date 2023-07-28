@@ -31,6 +31,7 @@
    - solid
    - [라이브러리를 선택하는 방법](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-library.md)
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
+   - [CI/CD](https://github.com/boyon99/TIL/blob/main/develop/23-07-26-CICD.md)
 
 
 ## NODE
