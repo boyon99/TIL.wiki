@@ -32,6 +32,7 @@
    - [라이브러리를 선택하는 방법](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-library.md)
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
    - [CI/CD](https://github.com/boyon99/TIL/blob/main/develop/23-07-26-CICD.md)
+   - [관심사의 분리(Separation of Concerns, SoC)와 단일 책임 원칙(Single Responsibility Principle, SRP)](https://github.com/boyon99/TIL/blob/main/develop/23-08-06-SoC-SPR.md)
 
 
 ## NODE
@@ -47,6 +48,7 @@
    - [gitflow](https://github.com/boyon99/TIL/blob/main/git/23-02-11-gitflow.md)
    - [version control system](https://github.com/boyon99/TIL/blob/main/git/23-03-13-version-control-system.md)
    - [git hook과 husky](https://github.com/boyon99/TIL/blob/main/git/23-07-26-git-hooks.md)
+   - [github actions](https://github.com/boyon99/TIL/blob/main/git/23-07-26-github-actions.md)
 
 
 ## LINUX
@@ -177,3 +179,4 @@
    - 최적화
    - 불변성
    - Framer Motion과 react-spring
+   - [Context API를 사용하여 컴포넌트에 의존성 주입하기](https://github.com/boyon99/TIL/blob/main/react/23-08-07-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%ED%95%98%EA%B8%B0.md)
