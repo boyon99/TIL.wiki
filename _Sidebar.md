@@ -9,4 +9,5 @@
 - [webpack](https://github.com/boyon99/Webpack) & [parcel](https://github.com/boyon99/Parcel)
 - [zustand](https://github.com/boyon99/zustand) & [redux](https://github.com/boyon99/redux) 
 - [react](https://github.com/boyon99/react-project)
+- [ajax](https://github.com/boyon99/Ajax)
 
