@@ -27,10 +27,10 @@
 - [react를 활용한 미세먼지 관리](https://github.com/boyon99/fine-dust-alarm)
 
 **단체 프로젝트**
-- react를 활용한 일기 소통 어플 - [moodLog](https://github.com/orgs/REACT-2/repositories)
-- react를 활용한 당직연차관리 사이트 - [samsh](https://github.com/boyon99/smash-teams-FE)
-- 바닐라 JS를 활용한 영화사이트 - [megamovies](https://github.com/boyon99/MegaMovies)
-- next를 활용한 회사소개페이지 제작 사이트 - [intro](https://github.com/boyon99/TEAM-INTRO-FE)
+- [moodLog](https://github.com/orgs/REACT-2/repositories)
+- [samsh](https://github.com/boyon99/smash-teams-FE)
+- [megamovies](https://github.com/boyon99/MegaMovies)
+- [intro](https://github.com/boyon99/TEAM-INTRO-FE)
 
 
 #### blog
