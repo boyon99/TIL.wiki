@@ -1,4 +1,4 @@
-- [ ] https://github.com/boyon99/pre-start
+- [ ] [pre-start repo](https://github.com/boyon99/pre-start)
 - [ ] [react를 활용하여 최적화 테스트하기 (todo)](https://github.com/boyon99/react_todo-app)
 
 ### [site](https://github.com/boyon99/TIL/wiki/SITE)
