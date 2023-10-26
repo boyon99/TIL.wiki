@@ -24,11 +24,6 @@
    - [console](https://github.com/boyon99/TIL/blob/main/develop/23-01-06-console.md)
    - [개발자 도구](https://github.com/boyon99/TIL/blob/main/develop/23-03-08-devtools.md)
    - [Software Development Life Cycle](https://github.com/boyon99/TIL/blob/main/develop/23-03-13-SDLC.md)
-   - 디버깅
-   - TDD와 단위테스트(테스트코드)
-   - 코너케이스와 테스트 케이스
-   - JEST를 통한 코너케이스 작성하기
-   - solid
    - [라이브러리를 선택하는 방법](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-library.md)
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
    - [CI/CD](https://github.com/boyon99/TIL/blob/main/develop/23-07-26-CICD.md)
@@ -38,8 +33,7 @@
 ## NODE
 - [node](https://github.com/boyon99/TIL/tree/main/node)
    - [bundler](https://github.com/boyon99/TIL/blob/main/node/23-01-02-bundler.md)
-   - [유의적 버전](https://github.com/boyon99/TIL/blob/main/node/23-01-19-Semantic-Versioning.md)
-   - package.json 
+   - [유의적 버전](https://github.com/boyon99/TIL/blob/main/node/23-01-19-Semantic-Versioning.md) 
 
 ## GIT
 - [git](https://github.com/boyon99/TIL/tree/main/git)
@@ -176,7 +170,4 @@
    - [laxy](https://github.com/boyon99/TIL/blob/main/react/23-03-24-lazy.md)
    - [react query](https://github.com/boyon99/TIL/blob/main/react/23-03-24-react-query.md)
    - [axios](https://github.com/boyon99/TIL/blob/main/react/23-03-27-axios.md)
-   - 최적화
-   - 불변성
-   - Framer Motion과 react-spring
    - [Context API를 사용하여 컴포넌트에 의존성 주입하기](https://github.com/boyon99/TIL/blob/main/react/23-08-07-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%ED%95%98%EA%B8%B0.md)
