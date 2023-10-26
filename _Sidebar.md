@@ -1,5 +1,3 @@
-- [ ] [pre-start repo](https://github.com/boyon99/pre-start)
-
 ### [site](https://github.com/boyon99/TIL/wiki/SITE)
 
 ### repo
