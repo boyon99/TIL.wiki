@@ -8,11 +8,11 @@
 - [NEXT](https://github.com/boyon99/next.js)
 - [TS](https://github.com/boyon99/typescript)
 - [WEBPACK](https://github.com/boyon99/Webpack)과 [PARCEL](https://github.com/boyon99/Parcel)
-- [REACT](https://github.com/boyon99/react-project)
 - [JS 라이브러리](https://github.com/boyon99/js-library)
 
 #### study
 
+- [REACT](https://github.com/boyon99/react)
 - [백준 문제퓰이](https://github.com/boyon99/baekjoon-js)
 - [테스트 코드](https://github.com/boyon99/test)
 - [알고리즘](https://github.com/boyon99/algorithm)
