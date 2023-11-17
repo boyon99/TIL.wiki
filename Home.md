@@ -27,7 +27,6 @@
    - [라이브러리를 선택하는 방법](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-library.md)
    - [clean code](https://github.com/boyon99/TIL/blob/main/develop/23-06-06-clean-code.md)
    - [CI/CD](https://github.com/boyon99/TIL/blob/main/develop/23-07-26-CICD.md)
-   - [관심사의 분리(Separation of Concerns, SoC)와 단일 책임 원칙(Single Responsibility Principle, SRP)](https://github.com/boyon99/TIL/blob/main/develop/23-08-06-SoC-SPR.md)
 
 
 ## NODE
