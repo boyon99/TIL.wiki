@@ -9,7 +9,7 @@
 - [TS](https://github.com/boyon99/typescript)
 - [WEBPACK](https://github.com/boyon99/Webpack)과 [PARCEL](https://github.com/boyon99/Parcel)
 - [JS 라이브러리](https://github.com/boyon99/js-library)
-- [REACT](https://github.com/boyon99/react)
+- [REACT](https://github.com/boyon99/react-project)
 
 #### study
 
