@@ -32,7 +32,6 @@
 ## NODE
 - [node](https://github.com/boyon99/TIL/tree/main/node)
    - [bundler](https://github.com/boyon99/TIL/blob/main/node/23-01-02-bundler.md)
-   - [유의적 버전](https://github.com/boyon99/TIL/blob/main/node/23-01-19-Semantic-Versioning.md) 
 
 ## GIT
 - [git](https://github.com/boyon99/TIL/tree/main/git)
