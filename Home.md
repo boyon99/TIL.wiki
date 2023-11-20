@@ -150,6 +150,7 @@
    - [모듈](https://github.com/boyon99/TIL/blob/main/js/23-02-04-module.md)
    - [Webpack](https://github.com/boyon99/Webpack)
    - [pacel](https://github.com/boyon99/Parcel)
+   - [object.is()](https://github.com/boyon99/TIL/blob/main/js/23-11-20-object.is.md)
 
 ## REACT
 - [REACT](https://github.com/boyon99/TIL/tree/main/react)
