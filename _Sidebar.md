@@ -10,6 +10,8 @@
 - [WEBPACK](https://github.com/boyon99/Webpack)과 [PARCEL](https://github.com/boyon99/Parcel)
 - [JS 라이브러리](https://github.com/boyon99/js-library)
 - [REACT](https://github.com/boyon99/react-project)
+   - [X] [리액트 상태관리 라이브러리](https://github.com/boyon99/react--state-management-library/tree/master)
+
 
 #### study
 
@@ -18,17 +20,16 @@
 - [X] [알고리즘](https://github.com/boyon99/algorithm)
 - [X] [clean code](https://github.com/boyon99/clean-code)
 - [X] [사전과제](https://github.com/boyon99/Pre-assignment)
-- [리액트 상태관리 라이브러리](https://github.com/boyon99/react--state-management-library/tree/master)
 
 #### project
 **개인 프로젝트**
 - [바닐라 JS를 통한 TODO](https://github.com/boyon99/Todo-2)
-- [바닐라 JS를 통한 영화 검색 사이트 만들기](https://github.com/boyon99/search-movie)
-- [react를 활용한 미세먼지 관리](https://github.com/boyon99/fine-dust-alarm)
+- [X] [바닐라 JS를 통한 영화 검색 사이트 만들기](https://github.com/boyon99/search-movie)
+- [X] [react를 활용한 미세먼지 관리](https://github.com/boyon99/fine-dust-alarm)
 
 **단체 프로젝트**
-- [moodLog](https://github.com/orgs/REACT-2/repositories)
-- [samsh](https://github.com/boyon99/smash-teams-FE)
+- [X] [moodLog](https://github.com/orgs/REACT-2/repositories)
+- [smash](https://github.com/boyon99/smash-teams-FE)
 - [megamovies](https://github.com/boyon99/MegaMovies)
 - [intro](https://github.com/boyon99/TEAM-INTRO-FE)
 
