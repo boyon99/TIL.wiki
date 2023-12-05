@@ -2,15 +2,12 @@
 
 ---
 ### repo
-#### language
-- [ ] [EXPRESS](https://github.com/boyon99/express)와 [NODE](https://github.com/boyon99/node.js)
-- [GIT](https://github.com/boyon99/git)
-- [NEXT](https://github.com/boyon99/next.js)
-- [TS](https://github.com/boyon99/typescript)
-- [ ] [WEBPACK](https://github.com/boyon99/Webpack)과 [PARCEL](https://github.com/boyon99/Parcel)
+
+#### JS
 - [JS 라이브러리](https://github.com/boyon99/js-library)
-- [X] [REACT](https://github.com/boyon99/react-project)
-   - [X] [리액트 상태관리 라이브러리](https://github.com/boyon99/react--state-management-library/tree/master)
+
+#### RRACT
+- [X] [리액트 상태관리 라이브러리](https://github.com/boyon99/react--state-management-library/tree/master)
 
 
 #### study
@@ -20,6 +17,10 @@
 - [X] [알고리즘](https://github.com/boyon99/algorithm)
 - [X] [clean code](https://github.com/boyon99/clean-code)
 - [X] [사전과제](https://github.com/boyon99/Pre-assignment)
+- [GIT](https://github.com/boyon99/git/wiki/GIT)
+- [ ] [EXPRESS](https://github.com/boyon99/express) & [NODE](https://github.com/boyon99/node.js)
+- [ ] [WEBPACK](https://github.com/boyon99/Webpack) & [PARCEL](https://github.com/boyon99/Parcel)
+
 
 #### project
 **개인 프로젝트**
