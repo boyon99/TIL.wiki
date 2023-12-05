@@ -3,13 +3,13 @@
 ---
 ### repo
 #### language
-- [EXPRESS](https://github.com/boyon99/express)와 [NODE](https://github.com/boyon99/node.js)
+- [ ] [EXPRESS](https://github.com/boyon99/express)와 [NODE](https://github.com/boyon99/node.js)
 - [GIT](https://github.com/boyon99/git)
 - [NEXT](https://github.com/boyon99/next.js)
 - [TS](https://github.com/boyon99/typescript)
-- [WEBPACK](https://github.com/boyon99/Webpack)과 [PARCEL](https://github.com/boyon99/Parcel)
+- [ ] [WEBPACK](https://github.com/boyon99/Webpack)과 [PARCEL](https://github.com/boyon99/Parcel)
 - [JS 라이브러리](https://github.com/boyon99/js-library)
-- [REACT](https://github.com/boyon99/react-project)
+- [X] [REACT](https://github.com/boyon99/react-project)
    - [X] [리액트 상태관리 라이브러리](https://github.com/boyon99/react--state-management-library/tree/master)
 
 
