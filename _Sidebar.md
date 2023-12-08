@@ -14,7 +14,6 @@
 
 - [X] [백준 문제퓰이](https://github.com/boyon99/baekjoon-js)
 - [ ] [테스트 코드](https://github.com/boyon99/test)
-- [X] [알고리즘](https://github.com/boyon99/algorithm)
 - [X] [clean code](https://github.com/boyon99/clean-code)
 - [X] [사전과제](https://github.com/boyon99/Pre-assignment)
 - [GIT](https://github.com/boyon99/git/wiki/GIT)
