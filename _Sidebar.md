@@ -1,7 +1,7 @@
 ### [site](https://github.com/boyon99/TIL/wiki/SITE)
 
 ---
-### repo
+## repo
 
 #### JS
 - [JS 라이브러리](https://github.com/boyon99/js-library)
@@ -20,7 +20,7 @@
 - [ ] [WEBPACK](https://github.com/boyon99/Webpack) & [PARCEL](https://github.com/boyon99/Parcel)
 
 
-#### project
+## project
 **개인 프로젝트**
 - [바닐라 JS를 통한 TODO](https://github.com/boyon99/Todo-2)
 - [X] [바닐라 JS를 통한 영화 검색 사이트 만들기](https://github.com/boyon99/search-movie)
