@@ -33,7 +33,9 @@
 - [intro](https://github.com/boyon99/TEAM-INTRO-FE)
 
 
-#### blog
+## blog
+
+**blog**
 - [github.io](https://github.com/boyon99/boyon99.github.io)
 
 
