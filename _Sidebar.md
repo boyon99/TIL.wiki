@@ -32,10 +32,7 @@
 - [megamovies](https://github.com/boyon99/MegaMovies)
 - [intro](https://github.com/boyon99/TEAM-INTRO-FE)
 
-
-## blog
-
-**blog**
+**github.io**
 - [github.io](https://github.com/boyon99/boyon99.github.io)
 
 
