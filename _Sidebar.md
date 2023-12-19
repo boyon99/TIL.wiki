@@ -12,7 +12,7 @@
 
 #### study
 
-- [X] [백준 문제퓰이](https://github.com/boyon99/baekjoon-js)
+- [X] [코테 풀이](https://github.com/boyon99/algorithm-test)
 - [ ] [테스트 코드](https://github.com/boyon99/test)
 - [X] [사전과제](https://github.com/boyon99/Pre-assignment)
 - [GIT](https://github.com/boyon99/git/wiki/GIT)
