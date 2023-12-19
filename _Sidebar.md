@@ -3,12 +3,11 @@
 ---
 ## repo
 
-#### JS
+#### javascript
 - [JS 라이브러리](https://github.com/boyon99/js-library)
 
-#### RRACT
+#### react
 - [X] [리액트 상태관리 라이브러리](https://github.com/boyon99/react--state-management-library/tree/master)
-
 
 #### study
 
