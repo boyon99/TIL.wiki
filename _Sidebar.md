@@ -11,12 +11,10 @@
 
 #### study
 
-- [X] [코딩테스트 문제 풀이](https://github.com/boyon99/algorithm-test)
+- [X] [코딩테스트](https://github.com/boyon99/algorithm-test)
 - [ ] [테스트 코드](https://github.com/boyon99/test)
 - [X] [사전과제](https://github.com/boyon99/Pre-assignment)
 - [GIT](https://github.com/boyon99/git/wiki/GIT)
-- [ ] [EXPRESS](https://github.com/boyon99/express) & [NODE](https://github.com/boyon99/node.js)
-- [ ] [WEBPACK](https://github.com/boyon99/Webpack) & [PARCEL](https://github.com/boyon99/Parcel)
 
 
 ## project
